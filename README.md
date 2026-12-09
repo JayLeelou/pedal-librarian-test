@@ -1,67 +1,67 @@
-# Pedal Librarian — version de test
+# Pedal Librarian — test version
 
-Pedal Librarian range les presets de tes pédales MIDI comme un plugin : une photo de chaque pédale, la liste de
-ses presets avec leurs noms et tes notes, et un clic pour rappeler un preset sur la pédale.
+Pedal Librarian manages the presets of your MIDI pedals like a plugin: a photo of each pedal, the list of its presets
+with their names and your notes, and one click to recall a preset on the pedal.
 
-**[⬇ Télécharger la dernière version (zip)](https://github.com/JayLeelou/pedal-librarian-test/releases/latest/download/Pedal-Librarian.zip)**
+**[⬇ Download the latest version (zip)](https://github.com/JayLeelou/pedal-librarian-test/releases/latest/download/Pedal-Librarian.zip)**
 
-Toutes les versions : [Releases](https://github.com/JayLeelou/pedal-librarian-test/releases).
+All versions: [Releases](https://github.com/JayLeelou/pedal-librarian-test/releases).
 
-## Ce qu'il faut
+## What you need
 
-- macOS 14 (Sonoma) ou plus récent, sur un Mac Apple Silicon ou Intel.
-- Aucune pédale nécessaire : sans interface MIDI branchée, l'app n'envoie rien. Tu peux tout explorer sans risque.
+- macOS 14 (Sonoma) or later, on an Apple Silicon or Intel Mac.
+- No pedal required: with no MIDI interface connected, the app sends nothing. You can explore everything safely.
 
-## Installer
+## Install
 
-1. Télécharge le zip et double-clique dessus pour le décompresser.
-2. Glisse **Pedal Librarian** dans ton dossier Applications.
+1. Download the zip and double-click it to unzip.
+2. Drag **Pedal Librarian** into your Applications folder.
 
-## La première ouverture (une seule fois)
+## First launch (once)
 
-C'est une version de test : elle n'est pas signée par Apple, alors macOS la bloque au premier lancement. C'est normal.
+This is a test version: it isn't signed by Apple, so macOS blocks it the first time. That's expected.
 
-1. Double-clique sur Pedal Librarian. macOS dit qu'il ne peut pas l'ouvrir : clique **Terminé** (ou **OK**).
-2. Ouvre **Réglages Système › Confidentialité et sécurité**.
-3. Descends jusqu'à « Pedal Librarian a été bloquée… » et clique **Ouvrir quand même**. Confirme avec ton mot de passe.
+1. Double-click Pedal Librarian. macOS says it can't open it: click **Done** (or **OK**).
+2. Open **System Settings › Privacy & Security**.
+3. Scroll down to "Pedal Librarian was blocked…" and click **Open Anyway**. Confirm with your password.
 
-Sur macOS 14 (Sonoma), un clic droit sur l'app › **Ouvrir** › **Ouvrir** suffit aussi.
+On macOS 14 (Sonoma), right-clicking the app › **Open** › **Open** also works.
 
-Plan B : ouvre Terminal, colle cette ligne et fais Entrée.
+Plan B: open Terminal, paste this line and press Return.
 
 ```
 xattr -dr com.apple.quarantine "/Applications/Pedal Librarian.app"
 ```
 
-## La visite guidée
+## The guided tour
 
-Au premier lancement, une visite de deux minutes présente l'app, étape par étape. Quelques presets d'exemple sont
-ajoutés à la MOOD MKII pour avoir quelque chose à regarder. Pour la revoir : menu **Aide › Visite guidée**.
-Au clavier : → ou Entrée pour avancer, ← pour reculer, Échap pour fermer.
+On first launch, a two-minute tour walks you through the app, step by step. A few example presets are added to the
+MOOD MKII so there's something to look at. To see it again: **Help › Guided tour**.
+Keyboard: → or Return to go forward, ← to go back, Esc to close.
 
-## Si tu as des pédales MIDI
+## If you have MIDI pedals
 
-Dans la colonne de gauche, choisis la **Sortie** (ton interface MIDI) et le **Canal** de la pédale. « Trouver ma
-pédale », dans le menu Sortie, la fait clignoter pour vérifier le branchement. Le **Journal MIDI** (bouton en haut à
-droite) montre chaque message envoyé. Écrire dans un emplacement de la pédale demande toujours une confirmation.
+In the left column, choose the **Output** (your MIDI interface) and the pedal's **Channel**. "Find my pedal", in the
+Output menu, makes it blink so you can check the wiring. The **MIDI log** (button at the top right) shows every message
+sent. Writing to a slot on the pedal always asks for confirmation.
 
-## Tes données
+## Your data
 
-Tout reste sur ton Mac, dans `~/Library/Application Support/PedalLibrarian`. Pour repartir à zéro, quitte l'app et
-supprime ce dossier.
+Everything stays on your Mac, in `~/Library/Application Support/PedalLibrarian`. To start over, quit the app and delete
+that folder.
 
-## Donne ton avis
+## Give feedback
 
-Ouvre une [issue](https://github.com/JayLeelou/pedal-librarian-test/issues/new) ou réponds à la personne qui t'a
-envoyé le lien, même en vrac :
+Open an [issue](https://github.com/JayLeelou/pedal-librarian-test/issues/new) or reply to whoever sent you the link,
+even in rough notes:
 
-- Qu'est-ce qui n'était pas clair, à la première ouverture et pendant la visite ?
-- Qu'est-ce que tu as essayé de faire sans y arriver ?
-- Un bogue ? Dis ce que tu faisais, et joins une capture d'écran (⇧⌘4).
-- Est-ce que tu t'en servirais avec tes pédales ? Pour quoi faire ?
+- What was unclear, on first launch and during the tour?
+- What did you try to do without success?
+- A bug? Tell us what you were doing, and attach a screenshot (⇧⌘4).
+- Would you use it with your pedals? For what?
 
-## À savoir
+## Good to know
 
-Ce dépôt contient seulement l'app à tester, pas son code. Les photos des pédales appartiennent à leurs fabricants
-(Chase Bliss, Hologram Electronics, Old Blood Noise Endeavors) et servent seulement à reconnaître les pédales dans
-l'app. Version de test : merci de ne pas la redistribuer.
+This repository only holds the app to test, not its source code. The pedal photos belong to their manufacturers
+(Chase Bliss, Hologram Electronics, Old Blood Noise Endeavors) and are only there to recognize the pedals in the app.
+Test version: please don't redistribute it.
